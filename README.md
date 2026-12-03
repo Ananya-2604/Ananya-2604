@@ -35,7 +35,7 @@ I'm a Computer Science Engineering student passionate about software development
 
 ### 📫 Connect With Me
 
-- LinkedIn: YOUR_LINKEDIN_URL
+- LinkedIn: https://www.linkedin.com/in/ananya-kothari-9a5a23387/
 - GitHub: https://github.com/YOUR_USERNAME
 
 ---
